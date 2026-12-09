@@ -38,14 +38,32 @@ The important shift is from asking an agent to reason over tables and columns to
 - [Microsoft Fabric documentation](https://learn.microsoft.com/fabric/)
 - [Microsoft IQ documentation](https://learn.microsoft.com/microsoft-iq/)
 
-## Community reference: Fabric IQ capacity monitoring
+## Community demos: Fabric IQ monitoring and Copilot integration
 
-- **[Fabric IQ Capacity Monitor](https://github.com/liamhowlett/fabric-iq-capacity-monitor)** — experimental, community-maintained reference implementation by **Liam Howlett** ([MIT-licensed source](https://github.com/liamhowlett/fabric-iq-capacity-monitor/blob/main/LICENSE)); not an official Microsoft tool or a production billing solution.
-- **What it demonstrates:** identifying Fabric IQ-originated semantic-model queries in Fabric workspace monitoring's `SemanticModelLogs` by inspecting `ApplicationContext.Sources[].Operation` for the observed `fabricaihub_mcp_server` prefix, then correlating query operations with `FabricCapacityOperationEvents` to estimate *recorded* capacity consumption (CU-seconds). The repository also includes KQL, deployment scripts, a semantic model, and a Power BI reporting example.
-- **Best place to start:** [discovery queries and methodology](https://github.com/liamhowlett/fabric-iq-capacity-monitor/blob/main/README.rst), [reusable KQL template](https://github.com/liamhowlett/fabric-iq-capacity-monitor/blob/main/src/kql/observability.template.kql), and [installation prerequisites](https://github.com/liamhowlett/fabric-iq-capacity-monitor/blob/main/docs/installation.rst).
-- **Interpretation and safety:** observed query-source metadata is not a universal identifier for all AI usage; matched compute is a lower bound for configured/monitored workspaces. Missing telemetry does not mean zero consumption. Evaluate tenant permissions, monitoring costs, identity/query-log sensitivity and the project's stated limitations before deploying into a test workspace.
+Two curated **external, runnable demonstrations** are available in [Community Demos](community-demos/README.md). Their original source repositories remain with their author; this portfolio contains setup guides and a helper script to clone them locally without copying their files into this GitHub repository.
 
-This is an **external learning reference**, not code authored or maintained in this portfolio. Use the original repository for the latest version, issues, and author attribution.
+| Demo | Purpose | Guided setup |
+| --- | --- | --- |
+| [Fabric IQ Capacity Monitor](https://github.com/liamhowlett/fabric-iq-capacity-monitor) by Liam Howlett | Find an observed Fabric IQ query source in Power BI semantic-model logs, correlate query activity with Fabric capacity-operation events and understand coverage limits. This is an MIT-licensed, experimental proof of concept rather than a Microsoft product or a billing meter. | [Demo 1](community-demos/fabric-iq-capacity-monitor.md) |
+| [One finance question, three Copilot surfaces](https://github.com/liamhowlett/fabric-iq-copilot-demo) by Liam Howlett | Explore synthetic finance data through Microsoft 365 Copilot, Copilot Cowork and GitHub Copilot / Power BI MCP, separating governed numerical facts from work-graph context. | [Demo 2](community-demos/fabric-iq-copilot-demo.md) |
+
+**Get both demo repositories for local learning:**
+
+```powershell
+Set-Location 02-fabric-iq/community-demos
+./Get-CommunityDemos.ps1
+```
+
+The local `_upstream/` copies are excluded from Git tracking; cloning does not deploy resources or imply tests were run.
+
+### Microsoft Ignite 2026 and product documentation
+
+- [Fabric IQ Ignite blog — slide's Microsoft short link](https://aka.ms/FabricIQ-Ignite26)
+- [Fabric IQ integrations overview](https://learn.microsoft.com/en-us/fabric/iq/connectors/overview)
+- [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
+- [Transition from standalone Power BI Copilot](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric#transition-from-standalone-power-bi-copilot)
+
+**Attribution and scope:** These are community projects credited to Liam Howlett. They are not authored by Mou Rakshit or tested as part of these original labs. Consult upstream source and licensing, Microsoft preview availability, tenant security and operating costs before use.
 
 ## Workshop extension
 
