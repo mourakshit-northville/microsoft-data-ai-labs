@@ -27,7 +27,7 @@ The emphasis here is on **original runnable demos, lab code, architecture exerci
 ## Repository map
 
 - [01 - Fabric Real-Time Intelligence](01-fabric-real-time-intelligence/README.md)
-- [02 - Fabric IQ](02-fabric-iq/README.md)
+- [02 - Fabric IQ](02-fabric-iq/README.md) — [community demos: monitoring and Copilot](02-fabric-iq/community-demos/README.md)
 - [03 - OneLake and Lakehouse](03-onelake-lakehouse/README.md)
 - [04 - Fabric Warehouse](04-fabric-warehouse/README.md)
 - [05 - Power BI](05-power-bi/README.md)
@@ -37,6 +37,10 @@ The emphasis here is on **original runnable demos, lab code, architecture exerci
 - [11 - Agentic AI Workshop Series](11-agentic-ai-workshops/README.md)
 - [12 - SQL Engineering Workshops](12-sql-engineering-workshops/README.md)
 - [13 - MouCo Enterprise Intelligence (Databricks)](13-mouco-enterprise-intelligence/README.md)
+
+## Community Fabric IQ demos (external references)
+
+The [Fabric IQ community demo collection](02-fabric-iq/community-demos/README.md) includes guided links and a local clone script for two Liam Howlett projects: [Fabric IQ Capacity Monitor](https://github.com/liamhowlett/fabric-iq-capacity-monitor) and [One finance question, three Copilot surfaces](https://github.com/liamhowlett/fabric-iq-copilot-demo). These are attributed upstream community demonstrations, not original code maintained in this portfolio.
 
 ## Featured hands-on labs
 
